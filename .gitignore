@@ -1,0 +1,8 @@
+﻿.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+lambda.zip
+.localstack/
+.DS_Store
